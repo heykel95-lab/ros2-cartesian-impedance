@@ -37,7 +37,7 @@ In a second terminal, set a target 30 mm below the surface and watch the force s
 ```bash
 source install/setup.bash
 ros2 topic pub --once /target_pose geometry_msgs/msg/PoseStamped \
-  "{pose: {position: {x: 0.307, y: 0.0, z: 0.54}, orientation: {x: 1.0, y: 0.0, z: 0.0, w: 0.0}}}"
+  "{pose: {position: {x: 0.307, y: 0.0, z: 0.54}, orientation: {x: 0.924, y: -0.383, z: 0.0, w: 0.0}}}"
 ros2 topic echo /contact_wrench --field wrench.force.z
 ```
 
